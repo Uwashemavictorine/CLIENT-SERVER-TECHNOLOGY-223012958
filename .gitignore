@@ -1,0 +1,23 @@
+﻿# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Env files (secrets)
+.env
+.env.*
+*.env
+backend/.env
+frontend/.env
+
+# Dependencies / builds
+node_modules/
+frontend/node_modules/
+frontend/dist/
+backend/.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Local DB / misc
+db.sqlite3
