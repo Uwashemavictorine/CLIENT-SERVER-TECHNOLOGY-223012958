@@ -1,5 +1,5 @@
 import React from "react";
-import { Link, NavLink, Route, Routes, Navigate } from "react-router-dom";
+import { Link, NavLink, Route, Routes } from "react-router-dom";
 import { useAuth } from "./lib/auth";
 import { ProtectedRoute } from "./components/ProtectedRoute";
 import LoginPage from "./pages/LoginPage";
@@ -9,6 +9,7 @@ import MyTicketsPage from "./pages/MyTicketsPage";
 import ScanPage from "./pages/ScanPage";
 import AnalyticsPage from "./pages/AnalyticsPage";
 import NotFoundPage from "./pages/NotFoundPage";
+import LandingPage from "./pages/LandingPage";
 
 export default function App() {
   const { token, profile, signOut, loading } = useAuth();
@@ -42,7 +43,7 @@ export default function App() {
 
       <main className="main">
         <Routes>
-          <Route path="/" element={<Navigate to="/matches" replace />} />
+          <Route path="/" element={<LandingPage />} />
           <Route path="/login" element={<LoginPage />} />
           <Route
             path="/matches"

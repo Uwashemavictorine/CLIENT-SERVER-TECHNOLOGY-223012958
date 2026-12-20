@@ -24,6 +24,7 @@ Full-stack stadium seat booking app.
 │   │   ├── lib/             # api, auth, supabase clients
 │   │   └── pages/           # route pages
 │   │       ├── LoginPage.jsx
+│   │       ├── LandingPage.jsx
 │   │       ├── MatchesPage.jsx
 │   │       ├── MatchDetailPage.jsx
 │   │       ├── MyTicketsPage.jsx
@@ -43,7 +44,7 @@ Full-stack stadium seat booking app.
 ## Pages
 | Path | Who | Purpose |
 |------|-----|---------|
-| `/` | all | redirects to /matches |
+| `/` | all | landing page |
 | `/login` | all | sign up / log in (fan or gate_staff) |
 | `/matches` | all | match list; staff can create matches and seats |
 | `/matches/:id` | all | match detail + stadium seat map + buy ticket |
