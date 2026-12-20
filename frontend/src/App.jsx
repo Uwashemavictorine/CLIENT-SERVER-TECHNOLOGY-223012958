@@ -8,6 +8,7 @@ import MatchDetailPage from "./pages/MatchDetailPage";
 import MyTicketsPage from "./pages/MyTicketsPage";
 import ScanPage from "./pages/ScanPage";
 import AnalyticsPage from "./pages/AnalyticsPage";
+import NotFoundPage from "./pages/NotFoundPage";
 
 export default function App() {
   const { token, profile, signOut, loading } = useAuth();
@@ -83,7 +84,7 @@ export default function App() {
               </ProtectedRoute>
             }
           />
-          <Route path="*" element={<div className="container"><p>Page not found.</p></div>} />
+          <Route path="*" element={<NotFoundPage />} />
         </Routes>
       </main>
 
