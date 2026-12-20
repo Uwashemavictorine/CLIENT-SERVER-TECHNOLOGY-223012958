@@ -11,7 +11,9 @@ const analyticsRoutes = require("./routes/analyticsRoutes");
 
 const app = express();
 
-app.use(cors({ origin: process.env.CLIENT_URL || "*", credentials: true }));
+const clientUrl = process.env.CLIENT_URL ? process.env.CLIENT_URL.replace(/\/$/, "") : null;
+
+app.use(cors({ origin: clientUrl || "*", credentials: true }));
 app.use(express.json());
 
 app.get("/api/health", (req, res) => res.json({ ok: true }));
